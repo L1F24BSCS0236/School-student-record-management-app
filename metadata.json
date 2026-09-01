@@ -1,0 +1,7 @@
+{
+  "name": "GHSS Ugali Smart Result Manager",
+  "description": "Smart student result and exam management system for Government Higher Secondary School (GHSS) Ugali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
