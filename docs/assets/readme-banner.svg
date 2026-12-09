@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">GHSS SMART RESULT MANAGER</title><desc id="banner-desc">Organize classes, exams and student results.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0B1326"/><stop offset="65%" stop-color="#131D34"/><stop offset="100%" stop-color="#10273B"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#54D2AC"/><stop offset="100%" stop-color="#71C6FF"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#A0B7D2" stroke-opacity=".055" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1100" height="250" rx="24" fill="url(#bg)"/>
+  <rect width="1100" height="250" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1098" height="248" rx="23" fill="none" stroke="#54D2AC" stroke-opacity=".22"/>
+  <circle cx="943" cy="115" r="113" fill="#54D2AC" opacity=".055"/>
+  <circle cx="1014" cy="70" r="74" fill="#71C6FF" opacity=".07"/>
+  <path d="M814 190L877 139L925 159L980 109L1031 125" fill="none" stroke="#71C6FF" stroke-width="2.5" stroke-opacity=".28"/>
+  <path d="M844 218L891 172L955 188L1027 146" fill="none" stroke="#54D2AC" stroke-width="1.5" stroke-opacity=".22"/>
+  <circle cx="877" cy="139" r="5" fill="#71C6FF"><animate attributeName="opacity" values=".35;1;.35" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="980" cy="109" r="5" fill="#54D2AC"><animate attributeName="opacity" values="1;.28;1" dur="4.2s" repeatCount="indefinite"/></circle>
+  <circle cx="1031" cy="125" r="4" fill="#71C6FF"><animate attributeName="opacity" values=".2;.9;.2" dur="5.1s" repeatCount="indefinite"/></circle>
+  <rect x="66" y="39" width="5" height="14" rx="2" fill="#54D2AC"/>
+  <text x="85" y="51" fill="#71C6FF" font-size="17" font-family="Arial,sans-serif" letter-spacing="2.2" font-weight="700">ANDROID  /  EDUCATION TECHNOLOGY</text>
+  <text x="66" y="124" fill="#F3F7FF" font-size="46" font-family="Arial,Segoe UI,sans-serif" font-weight="800" letter-spacing=".5">GHSS SMART RESULT MANAGER</text>
+  <text x="69" y="168" fill="#B6C6D9" font-size="22" font-family="Arial,Segoe UI,sans-serif">Organize classes, exams and student results.</text>
+  <rect x="69" y="202" width="410" height="3" rx="1.5" fill="#36435A"/>
+  <rect x="69" y="202" width="140" height="3" rx="1.5" fill="url(#accent)"><animate attributeName="width" values="90;220;90" dur="5s" repeatCount="indefinite"/></rect>
+  <text x="72" y="231" fill="#7388A7" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.8">DESIGNED TO LEARN  •  BUILT TO IMPROVE</text>
+</svg>
