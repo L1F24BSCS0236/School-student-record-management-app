@@ -155,7 +155,7 @@ fun AuthScreen(
                         if (pin == settings.teacherPin) {
                             onUnlockSuccess()
                         } else {
-                            errorMessage = "Incorrect PIN. Default is 1234."
+                            errorMessage = "Incorrect PIN. Please try again."
                         }
                     },
                     modifier = Modifier
